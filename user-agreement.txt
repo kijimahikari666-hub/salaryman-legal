@@ -2,7 +2,7 @@ SalaryMan — User Agreement
 
 SalaryMan estimates your earnings from numbers you type in yourself. It is not payroll software, and the amounts it shows are not your actual pay. The news summaries and market prices on its Home page are general information, not advice.
 
-Last updated October 12, 2026
+Last updated November 26, 2026
 
 1. Acceptance
 
@@ -54,11 +54,15 @@ The links under each news item open the original article on the publisher’s ow
 
 Some publishers ask you to register or pay before you can read a full article. Whether you do is entirely between you and that publisher. SalaryMan takes no part in, and receives nothing from, any such arrangement.
 
+The Translate button in the reader shows a machine translation of the page, produced by the translation feature built into iOS. It can be wrong or incomplete. The publisher’s original text is the authoritative version, and one tap brings it back. SalaryMan does not edit, store, or redistribute the translation.
+
 The Ask AI button opens ChatGPT (a service of OpenAI) or Claude (a service of Anthropic) with the figures from that page typed in as a question. Those services are not ours. What you ask there and what they answer is between you and them; SalaryMan takes no part in it, receives nothing from it, and their answers are not advice from SalaryMan.
 
 7. License
 
 You are granted a personal, non-exclusive, non-transferable license to use SalaryMan on devices you own or control, for personal, non-commercial purposes.
+
+Third-party materials: most icons in the app come from Remix Icon (Remix Icon License v1.0). The precious-metals icon is "Gold" by Streamline (streamlinehq.com), used under the Creative Commons Attribution 4.0 licence (creativecommons.org/licenses/by/4.0) and scaled down to fit. The seven-segment digits use the DSEG typeface by Keshikan (SIL Open Font License 1.1).
 
 8. No Warranty
 
